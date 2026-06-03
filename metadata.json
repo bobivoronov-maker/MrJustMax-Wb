@@ -1,0 +1,8 @@
+{
+  "name": "mrJustMax Cyber-Profile",
+  "description": "Premium dark-cyberpunk portal and personal profile for mrJustMax.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
